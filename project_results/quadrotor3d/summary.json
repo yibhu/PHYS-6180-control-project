@@ -1,0 +1,46 @@
+{
+  "figures": [
+    "control_input.png",
+    "lyapunov_decrease_histogram.png",
+    "quadrotor3d_lyapunov_inside_roa.png",
+    "quadrotor3d_position_trajectories.png",
+    "state_trajectory.png",
+    "success_rate_vs_radius.png"
+  ],
+  "metrics": {
+    "baseline_success_rate_on_rollout_set": 1.0,
+    "candidate_initial_states": 26,
+    "convergent_trajectories_used_for_main_position_plot": 6,
+    "fraction_positive_v_increase_on_samples": 0.89625,
+    "initial_states_inside_roa": 0,
+    "initial_states_outside_roa": 26,
+    "inside_roa_trajectories_with_violation": 0,
+    "max_empirical_v_increase_on_samples": 0.035758204687300184,
+    "max_final_position_norm_among_plotted": 0.028965152642563764,
+    "max_violation_inside_roa": NaN,
+    "nn_success_rate_on_rollout_set": 0.23076923076923078,
+    "position_radius_used": 0.03,
+    "rho": null,
+    "rho_source": "empirical from successful, non-violating rollouts with LQR-approximation controller; not certified",
+    "roa_visualization": "no full ROA visualization in 12D; trajectory classification uses empirical rho only",
+    "success_rate_vs_radius_baseline": {
+      "0.25": 1.0,
+      "0.5": 1.0,
+      "0.75": 1.0,
+      "1.0": 1.0
+    },
+    "success_rate_vs_radius_nn": {
+      "0.25": 1.0,
+      "0.5": 1.0,
+      "0.75": 1.0,
+      "1.0": 0.8333333333333334
+    },
+    "trajectories_used_for_v_plot": 0
+  },
+  "notes": [
+    "The repo bundles a pretrained quadrotor3d forward model but does not bundle controller/Lyapunov checkpoints.",
+    "This wrapper trains lightweight neural approximators of the analytical LQR controller and quadratic value in order to generate rollout and V(t) figures quickly.",
+    "These quadrotor3d quick/full results are presentation-oriented reproductions, not the repo's full adversarially-certified MILP training pipeline.",
+    "The displayed rho and inside/outside classification are empirical, not certified."
+  ]
+}

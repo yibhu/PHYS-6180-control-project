@@ -1,0 +1,4 @@
+Loaded bundled pendulum controller, Lyapunov, and second-order forward-model checkpoints from the repo.
+Rollouts use the original continuous pendulum dynamics, while the Lyapunov decrease heatmap uses the repo's learned discrete-time model.
+Baseline controller is the energy-shaping plus LQR controller used by the repo to generate pretraining data.
+Certified rho was computed with neural_network_lyapunov.lyapunov.LyapunovDiscreteTimeHybridSystem.compute_region_of_attraction.

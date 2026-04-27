@@ -1,0 +1,4 @@
+Loaded bundled quadrotor2d controller, Lyapunov, and continuous-time forward-model checkpoints from the repo.
+The repo does not expose a certified compute_region_of_attraction path for these continuous-time bundled checkpoints.
+The displayed rho and ROA projection are empirical/visual, not certified.
+Baseline controller is the analytical LQR controller defined by the example script.

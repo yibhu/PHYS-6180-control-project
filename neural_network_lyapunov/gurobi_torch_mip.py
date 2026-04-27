@@ -375,7 +375,15 @@ class GurobiTorchMIP:
     """
     def __init__(self, dtype):
         self.dtype = dtype
-        self.gurobi_model = gurobipy.Model()
+        try:
+            self.gurobi_model = gurobipy.Model()
+        except gurobipy.GurobiError as e:
+            raise RuntimeError(
+                "Failed to initialize a Gurobi model. "
+                "This project requires a working Gurobi installation and "
+                "a valid active license. "
+                f"Original Gurobi error: {e}"
+            ) from e
         self.r = []
         self.zeta = []
         self.Ain_r_row = []
@@ -615,7 +623,7 @@ class GurobiTorchMIP:
         constr = self.gurobi_model.addMConstr(A_flat.detach().numpy(),
                                               x_flat,
                                               sense=sense,
-                                              b=b,
+                                              b=b.detach().numpy(),
                                               name=name)
         continuous_var_flag = \
             [xi in self.r_indices.keys() for xi in x_flat]

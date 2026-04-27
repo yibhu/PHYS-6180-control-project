@@ -1,0 +1,43 @@
+{
+  "figures": [
+    "control_input.png",
+    "lyapunov_decrease_histogram.png",
+    "lyapunov_slice_yz.png",
+    "quadrotor2d_lyapunov_inside_roa.png",
+    "quadrotor2d_position_trajectories_with_roa.png",
+    "state_trajectory.png",
+    "success_rate_vs_radius.png"
+  ],
+  "metrics": {
+    "baseline_success_rate_on_rollout_set": 1.0,
+    "fraction_positive_vdot_on_samples": 0.837,
+    "initial_states_inside_roa": 31,
+    "initial_states_outside_roa": 0,
+    "inside_roa_trajectories_with_violation": 4,
+    "max_empirical_v_increase_on_samples": 2.2987045673109385,
+    "max_violation_inside_roa": 0.3267556121583889,
+    "nn_success_rate_on_rollout_set": 1.0,
+    "rho": 2.465978306683963,
+    "rho_source": "empirical from successful, non-violating continuous-time rollouts; not certified",
+    "roa_visualization": "projection onto y-z with theta, velocities fixed to zero; empirical, not certified",
+    "success_rate_vs_radius_baseline": {
+      "0.25": 1.0,
+      "0.5": 1.0,
+      "0.75": 1.0,
+      "1.0": 1.0
+    },
+    "success_rate_vs_radius_nn": {
+      "0.25": 1.0,
+      "0.5": 1.0,
+      "0.75": 1.0,
+      "1.0": 1.0
+    },
+    "trajectories_used_for_v_plot": 27
+  },
+  "notes": [
+    "Loaded bundled quadrotor2d controller, Lyapunov, and continuous-time forward-model checkpoints from the repo.",
+    "The repo does not expose a certified compute_region_of_attraction path for these continuous-time bundled checkpoints.",
+    "The displayed rho and ROA projection are empirical/visual, not certified.",
+    "Baseline controller is the analytical LQR controller defined by the example script."
+  ]
+}

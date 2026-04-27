@@ -1,0 +1,43 @@
+{
+  "figures": [
+    "control_input.png",
+    "lyapunov_contour.png",
+    "lyapunov_decrease_heatmap.png",
+    "pendulum_lyapunov_inside_roa.png",
+    "pendulum_phase_trajectories_with_roa.png",
+    "state_trajectory.png",
+    "success_rate_vs_radius.png"
+  ],
+  "metrics": {
+    "baseline_success_rate_on_rollout_set": 1.0,
+    "final_v_mean": 0.0825400198601891,
+    "fraction_positive_v_increase_on_grid": 0.0,
+    "initial_states_inside_roa": 15,
+    "initial_states_outside_roa": 40,
+    "inside_roa_trajectories_with_violation": 5,
+    "max_empirical_v_increase_on_grid": 0.0,
+    "max_violation_inside_roa": 0.0003386844895800308,
+    "nn_success_rate_on_rollout_set": 0.9454545454545454,
+    "rho": 0.28885360648294095,
+    "rho_source": "certified via LyapunovDiscreteTimeHybridSystem.compute_region_of_attraction",
+    "success_rate_vs_radius_baseline": {
+      "0.25": 1.0,
+      "0.5": 1.0,
+      "0.75": 1.0,
+      "1.0": 1.0
+    },
+    "success_rate_vs_radius_nn": {
+      "0.25": 1.0,
+      "0.5": 0.8,
+      "0.75": 0.4,
+      "1.0": 0.5
+    },
+    "trajectories_used_for_v_plot": 10
+  },
+  "notes": [
+    "Loaded bundled pendulum controller, Lyapunov, and second-order forward-model checkpoints from the repo.",
+    "Rollouts use the original continuous pendulum dynamics, while the Lyapunov decrease heatmap uses the repo's learned discrete-time model.",
+    "Baseline controller is the energy-shaping plus LQR controller used by the repo to generate pretraining data.",
+    "Certified rho was computed with neural_network_lyapunov.lyapunov.LyapunovDiscreteTimeHybridSystem.compute_region_of_attraction."
+  ]
+}

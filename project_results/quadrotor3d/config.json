@@ -1,0 +1,15 @@
+{
+  "checkpoints": {
+    "controller": "/mnt/c/Users/yhu20/Desktop/CS/Codes/neural-network-lyapunov/project_results/quadrotor3d/checkpoints/controller_lqr_approx_quick.pt",
+    "forward_model": "/mnt/c/Users/yhu20/Desktop/CS/Codes/neural-network-lyapunov/neural_network_lyapunov/examples/quadrotor3d/data/quadrotor_forward_relu14.pt",
+    "lyapunov": "/mnt/c/Users/yhu20/Desktop/CS/Codes/neural-network-lyapunov/project_results/quadrotor3d/checkpoints/lyapunov_lqr_approx_quick.pt"
+  },
+  "mode": "quick",
+  "seed": 0,
+  "system": "quadrotor3d",
+  "training": {
+    "control_epochs": 15,
+    "num_samples": 4000,
+    "value_epochs": 15
+  }
+}

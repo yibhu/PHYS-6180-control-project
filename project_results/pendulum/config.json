@@ -1,0 +1,10 @@
+{
+  "checkpoints": {
+    "controller": "/mnt/c/Users/yhu20/Desktop/CS/Codes/neural-network-lyapunov/neural_network_lyapunov/examples/pendulum/data/pendulum_controller1.pt",
+    "forward_model": "/mnt/c/Users/yhu20/Desktop/CS/Codes/neural-network-lyapunov/neural_network_lyapunov/examples/pendulum/data/pendulum_second_order_forward_relu2.pt",
+    "lyapunov": "/mnt/c/Users/yhu20/Desktop/CS/Codes/neural-network-lyapunov/neural_network_lyapunov/examples/pendulum/data/pendulum_lyapunov1.pt"
+  },
+  "mode": "quick",
+  "seed": 0,
+  "system": "pendulum"
+}

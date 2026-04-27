@@ -1,0 +1,4 @@
+The repo bundles a pretrained quadrotor3d forward model but does not bundle controller/Lyapunov checkpoints.
+This wrapper trains lightweight neural approximators of the analytical LQR controller and quadratic value in order to generate rollout and V(t) figures quickly.
+These quadrotor3d quick/full results are presentation-oriented reproductions, not the repo's full adversarially-certified MILP training pipeline.
+The displayed rho and inside/outside classification are empirical, not certified.
